@@ -1,0 +1,523 @@
+# Picture credits
+
+All pictures belong to their artists and publishers. They are bundled for your own private play. Please do not post this folder publicly.
+
+- *Is It Wrong to Try to Pick Up Girls in a Dungeon?* and *Sword Oratoria* by Fujino Omori (SB Creative, English edition Yen Press), illustrated by Suzuhito Yasuda and Kiyotaka Haimura. Anime by J.C.Staff. Games, manga and side stories belong to their own publishers.
+- Portraits and most place pictures are crops of files hosted on danmachi.fandom.com.
+- The maps of Orario, of the Dungeon with Babel and of the land around Orario were drawn for this extension, and so were the scenes in the last list.
+- Short notes on magic, Skills, outfits and places were written for the world book. They draw on the novels and on danmachi.fandom.com, whose text is CC BY-SA 3.0.
+
+## Characters
+
+- bell_cranel_1.webp: Bell Cranel Character Art.png · https://danmachi.fandom.com/wiki/File:Bell_Cranel_Character_Art.png
+- bell_cranel_2.webp: Bell1 character sheet.jpg · https://danmachi.fandom.com/wiki/File:Bell1_character_sheet.jpg
+- bell_cranel_3.webp: Bell and Ryuu.png · https://danmachi.fandom.com/wiki/File:Bell_and_Ryuu.png
+- bell_cranel_4.webp: Bell and Hermes.png · https://danmachi.fandom.com/wiki/File:Bell_and_Hermes.png
+- bell_cranel_5.webp: Hyakinthos vs Bell.jpg · https://danmachi.fandom.com/wiki/File:Hyakinthos_vs_Bell.jpg
+- bell_cranel_6.webp: Bell Cranel Anime 6.png · https://danmachi.fandom.com/wiki/File:Bell_Cranel_Anime_6.png
+- bell_cranel_7.webp: Bell design season4.png · https://danmachi.fandom.com/wiki/File:Bell_design_season4.png
+- bell_cranel_8.webp: Haruhime and Others.png · https://danmachi.fandom.com/wiki/File:Haruhime_and_Others.png
+- bell_cranel_9.webp: Bell Cranel Anime 10.png · https://danmachi.fandom.com/wiki/File:Bell_Cranel_Anime_10.png
+- bell_cranel_10.webp: Bell Cranel Anime 4.png · https://danmachi.fandom.com/wiki/File:Bell_Cranel_Anime_4.png
+- bell_cranel_11.webp: Bell Arrow of Orion Character Art.jpg · https://danmachi.fandom.com/wiki/File:Bell_Arrow_of_Orion_Character_Art.jpg
+- bell_cranel_12.webp: Elegant Bell Anime.png · https://danmachi.fandom.com/wiki/File:Elegant_Bell_Anime.png
+- bell_cranel_13.webp: Bell Crannel Anime SeasonV.jpg · https://danmachi.fandom.com/wiki/File:Bell_Crannel_Anime_SeasonV.jpg
+- bell_cranel_14.webp: Bell season v promo.png · https://danmachi.fandom.com/wiki/File:Bell_season_v_promo.png
+- bell_cranel_15.webp: Sleep Deprived Bell Anime.png · https://danmachi.fandom.com/wiki/File:Sleep_Deprived_Bell_Anime.png
+- hestia_1.webp: Hestia Character Art1.jpg · https://danmachi.fandom.com/wiki/File:Hestia_Character_Art1.jpg
+- hestia_2.webp: Hestia Character Art6.jpg · https://danmachi.fandom.com/wiki/File:Hestia_Character_Art6.jpg
+- hestia_3.webp: Hestia Character Art8.jpg · https://danmachi.fandom.com/wiki/File:Hestia_Character_Art8.jpg
+- hestia_4.webp: Hestia Character Art3.jpg · https://danmachi.fandom.com/wiki/File:Hestia_Character_Art3.jpg
+- hestia_5.webp: Bell and Hestia 5.png · https://danmachi.fandom.com/wiki/File:Bell_and_Hestia_5.png
+- hestia_6.webp: Hestia Anime.png · https://danmachi.fandom.com/wiki/File:Hestia_Anime.png
+- hestia_7.webp: Welf and Hestia.jpg · https://danmachi.fandom.com/wiki/File:Welf_and_Hestia.jpg
+- hestia_8.webp: Hestia Danmachi IV E1.jpg · https://danmachi.fandom.com/wiki/File:Hestia_Danmachi_IV_E1.jpg
+- hestia_9.webp: Hey World Cover.jpg · https://danmachi.fandom.com/wiki/File:Hey_World_Cover.jpg
+- hestia_10.webp: Hestia uses Dios Aedes Vesta Anime.jpg · https://danmachi.fandom.com/wiki/File:Hestia_uses_Dios_Aedes_Vesta_Anime.jpg
+- hestia_11.webp: Hestia Arrow of Orion Character Art.jpg · https://danmachi.fandom.com/wiki/File:Hestia_Arrow_of_Orion_Character_Art.jpg
+- liliruca_arde_1.webp: Liliruca Arde 92.png · https://danmachi.fandom.com/wiki/File:Liliruca_Arde_92.png
+- liliruca_arde_2.webp: Liliruca Arrow of Orion Character Art.jpg · https://danmachi.fandom.com/wiki/File:Liliruca_Arrow_of_Orion_Character_Art.jpg
+- liliruca_arde_3.webp: Liliruca Arde Anime 9.png · https://danmachi.fandom.com/wiki/File:Liliruca_Arde_Anime_9.png
+- liliruca_arde_4.webp: Hestia, Lili and Ais - Illustration.jpg · https://danmachi.fandom.com/wiki/File:Hestia%2C_Lili_and_Ais_-_Illustration.jpg
+- liliruca_arde_5.webp: Lili Season 2.png · https://danmachi.fandom.com/wiki/File:Lili_Season_2.png
+- liliruca_arde_6.webp: Ryuu and Lili.png · https://danmachi.fandom.com/wiki/File:Ryuu_and_Lili.png
+- liliruca_arde_7.webp: Hestia and Lili in dress.jpg · https://danmachi.fandom.com/wiki/File:Hestia_and_Lili_in_dress.jpg
+- liliruca_arde_8.webp: Haruhime fan.webp · https://danmachi.fandom.com/wiki/File:Haruhime_fan.webp
+- liliruca_arde_9.webp: Liliruca_Orario_Rhapsodia_Character_Art.png · https://danmachi.fandom.com/wiki/File:Liliruca_Orario_Rhapsodia_Character_Art.png
+- liliruca_arde_10.webp: DanMachi Volume 18 LE Booklet 03.jpg · https://danmachi.fandom.com/wiki/File:DanMachi_Volume_18_LE_Booklet_03.jpg
+- welf_crozzo_1.webp: Welf Crozzo Anime.png · https://danmachi.fandom.com/wiki/File:Welf_Crozzo_Anime.png
+- welf_crozzo_2.webp: Welf Crozzo 34.png · https://danmachi.fandom.com/wiki/File:Welf_Crozzo_34.png
+- welf_crozzo_3.webp: Welf Arrow of Orion Character Art.jpg · https://danmachi.fandom.com/wiki/File:Welf_Arrow_of_Orion_Character_Art.jpg
+- welf_crozzo_4.webp: Welf Arrow of Orion Character Art.jpg · https://danmachi.fandom.com/wiki/File:Welf_Arrow_of_Orion_Character_Art.jpg
+- welf_crozzo_5.webp: Welf Full Body Season 4.jpg · https://danmachi.fandom.com/wiki/File:Welf_Full_Body_Season_4.jpg
+- welf_crozzo_6.webp: Welf Orario Rhapsodia Character Art.png · https://danmachi.fandom.com/wiki/File:Welf_Orario_Rhapsodia_Character_Art.png
+- welf_crozzo_7.webp: Seeking Gold Scene Card DanChro.jpg · https://danmachi.fandom.com/wiki/File:Seeking_Gold_Scene_Card_DanChro.jpg
+- welf_crozzo_8.webp: Welf Crozzo 100.png · https://danmachi.fandom.com/wiki/File:Welf_Crozzo_100.png
+- welf_crozzo_9.webp: Welf Romantic Blacksmith Tachie DanChro.jpg · https://danmachi.fandom.com/wiki/File:Welf_Romantic_Blacksmith_Tachie_DanChro.jpg
+- mikoto_yamato_1.webp: Yamato Mikoto Anime.png · https://danmachi.fandom.com/wiki/File:Yamato_Mikoto_Anime.png
+- mikoto_yamato_2.webp: Mikoto Season 2.png · https://danmachi.fandom.com/wiki/File:Mikoto_Season_2.png
+- mikoto_yamato_3.webp: Hestia and Others 9.png · https://danmachi.fandom.com/wiki/File:Hestia_and_Others_9.png
+- mikoto_yamato_4.webp: Mikoto Full Body Season 4.jpg · https://danmachi.fandom.com/wiki/File:Mikoto_Full_Body_Season_4.jpg
+- mikoto_yamato_5.webp: Samurai flash mikoto.png · https://danmachi.fandom.com/wiki/File:Samurai_flash_mikoto.png
+- mikoto_yamato_6.webp: Mikoto Character Profile DanFull.jpg · https://danmachi.fandom.com/wiki/File:Mikoto_Character_Profile_DanFull.jpg
+- haruhime_sanjouno_1.webp: Haruhime and Others.png · https://danmachi.fandom.com/wiki/File:Haruhime_and_Others.png
+- haruhime_sanjouno_2.webp: Haruhime with Oubu Anime.jpg · https://danmachi.fandom.com/wiki/File:Haruhime_with_Oubu_Anime.jpg
+- haruhime_sanjouno_3.webp: Haruhime embarassed season 4.png · https://danmachi.fandom.com/wiki/File:Haruhime_embarassed_season_4.png
+- haruhime_sanjouno_4.webp: Haruhime and Daphne.png · https://danmachi.fandom.com/wiki/File:Haruhime_and_Daphne.png
+- haruhime_sanjouno_5.webp: Haruhime Orario Rhapsodia Character Art.png · https://danmachi.fandom.com/wiki/File:Haruhime_Orario_Rhapsodia_Character_Art.png
+- haruhime_sanjouno_6.webp: DanMachi Volume 14 2.png · https://danmachi.fandom.com/wiki/File:DanMachi_Volume_14_2.png
+- haruhime_sanjouno_7.webp: Haruhime TagaTame x DanMachi III Collab 1.jpg · https://danmachi.fandom.com/wiki/File:Haruhime_TagaTame_x_DanMachi_III_Collab_1.jpg
+- haruhime_sanjouno_8.webp: Haruhime TagaTame x DanMachi III Collab 1.jpg · https://danmachi.fandom.com/wiki/File:Haruhime_TagaTame_x_DanMachi_III_Collab_1.jpg
+- aiz_wallenstein_1.webp: Ais Wallenstein Character Art.png · https://danmachi.fandom.com/wiki/File:Ais_Wallenstein_Character_Art.png
+- aiz_wallenstein_2.webp: Ais1 design sheet.jpg · https://danmachi.fandom.com/wiki/File:Ais1_design_sheet.jpg
+- aiz_wallenstein_3.webp: Aiz Wallenstein.jpg · https://danmachi.fandom.com/wiki/File:Aiz_Wallenstein.jpg
+- aiz_wallenstein_4.webp: Ais' Reaction to Debt.png · https://danmachi.fandom.com/wiki/File:Ais%27_Reaction_to_Debt.png
+- aiz_wallenstein_5.webp: Riveria-Ais-Bell.webp · https://danmachi.fandom.com/wiki/File:Riveria-Ais-Bell.webp
+- aiz_wallenstein_6.webp: Ais Dance Anime 1.png · https://danmachi.fandom.com/wiki/File:Ais_Dance_Anime_1.png
+- aiz_wallenstein_7.webp: Ais Edas Anime 1.png · https://danmachi.fandom.com/wiki/File:Ais_Edas_Anime_1.png
+- aiz_wallenstein_8.webp: Ais Staring.jpg · https://danmachi.fandom.com/wiki/File:Ais_Staring.jpg
+- aiz_wallenstein_9.webp: Acrylic ais 2.png · https://danmachi.fandom.com/wiki/File:Acrylic_ais_2.png
+- aiz_wallenstein_10.webp: Ais casual SO.jpg · https://danmachi.fandom.com/wiki/File:Ais_casual_SO.jpg
+- aiz_wallenstein_11.webp: Right Light Rise Cover.jpg · https://danmachi.fandom.com/wiki/File:Right_Light_Rise_Cover.jpg
+- aiz_wallenstein_12.webp: Ais Wall S5.png · https://danmachi.fandom.com/wiki/File:Ais_Wall_S5.png
+- aiz_wallenstein_13.webp: DanMachi Volume 21 Ais Epilogue.png · https://danmachi.fandom.com/wiki/File:DanMachi_Volume_21_Ais_Epilogue.png
+- lyu_leon_1.webp: Syr and Ryuu 2.png · https://danmachi.fandom.com/wiki/File:Syr_and_Ryuu_2.png
+- lyu_leon_2.webp: Ryuu and Chloe.png · https://danmachi.fandom.com/wiki/File:Ryuu_and_Chloe.png
+- lyu_leon_3.webp: Bell and Ryuu.png · https://danmachi.fandom.com/wiki/File:Bell_and_Ryuu.png
+- lyu_leon_4.webp: Ryuu Lion Anime 6.png · https://danmachi.fandom.com/wiki/File:Ryuu_Lion_Anime_6.png
+- lyu_leon_5.webp: Ryuu Lion Anime 15.png · https://danmachi.fandom.com/wiki/File:Ryuu_Lion_Anime_15.png
+- lyu_leon_6.webp: Ryuu Lion Anime 16.png · https://danmachi.fandom.com/wiki/File:Ryuu_Lion_Anime_16.png
+- lyu_leon_7.webp: Ryuu Lyon Anime 16.png · https://danmachi.fandom.com/wiki/File:Ryuu_Lyon_Anime_16.png
+- lyu_leon_8.webp: Ryuu Astrea familia.jpg · https://danmachi.fandom.com/wiki/File:Ryuu_Astrea_familia.jpg
+- lyu_leon_9.webp: Young Ryu SeasonIV.jpg · https://danmachi.fandom.com/wiki/File:Young_Ryu_SeasonIV.jpg
+- lyu_leon_10.webp: Ryuu Lion Movie Character Art.png · https://danmachi.fandom.com/wiki/File:Ryuu_Lion_Movie_Character_Art.png
+- lyu_leon_11.webp: Ryuu against hogni.png · https://danmachi.fandom.com/wiki/File:Ryuu_against_hogni.png
+- lyu_leon_12.webp: Ryuu graceful smile.png · https://danmachi.fandom.com/wiki/File:Ryuu_graceful_smile.png
+- lyu_leon_13.webp: Acrylic ryuu astraea.jpg · https://danmachi.fandom.com/wiki/File:Acrylic_ryuu_astraea.jpg
+- syr_flover_1.webp: Syr Side Story.png · https://danmachi.fandom.com/wiki/File:Syr_Side_Story.png
+- syr_flover_2.webp: Bell and Syr 5.png · https://danmachi.fandom.com/wiki/File:Bell_and_Syr_5.png
+- syr_flover_3.webp: Syr and Ryuu 2.png · https://danmachi.fandom.com/wiki/File:Syr_and_Ryuu_2.png
+- syr_flover_4.webp: Syr Anime 7.png · https://danmachi.fandom.com/wiki/File:Syr_Anime_7.png
+- syr_flover_5.webp: Syr feed season 5.png · https://danmachi.fandom.com/wiki/File:Syr_feed_season_5.png
+- syr_flover_6.webp: Syr in spoon aqua season 5.png · https://danmachi.fandom.com/wiki/File:Syr_in_spoon_aqua_season_5.png
+- syr_flover_7.webp: Syr glare season 5.png · https://danmachi.fandom.com/wiki/File:Syr_glare_season_5.png
+- syr_flover_8.webp: Episode Freya 391.jpg · https://danmachi.fandom.com/wiki/File:Episode_Freya_391.jpg
+- freya_1.webp: Freya Anime 4.png · https://danmachi.fandom.com/wiki/File:Freya_Anime_4.png
+- freya_2.webp: Freya Anime 3.png · https://danmachi.fandom.com/wiki/File:Freya_Anime_3.png
+- freya_3.webp: Freya Intrigued Goddess.png · https://danmachi.fandom.com/wiki/File:Freya_Intrigued_Goddess.png
+- freya_4.webp: Freya Chronicle Memoria.jpg · https://danmachi.fandom.com/wiki/File:Freya_Chronicle_Memoria.jpg
+- freya_5.webp: Freya PROMO Desert Bloom.jpg · https://danmachi.fandom.com/wiki/File:Freya_PROMO_Desert_Bloom.jpg
+- freya_6.webp: Freya and Ottar - Episode Ryuu.png · https://danmachi.fandom.com/wiki/File:Freya_and_Ottar_-_Episode_Ryuu.png
+- freya_7.webp: Freya.jpg · https://danmachi.fandom.com/wiki/File:Freya.jpg
+- eina_tulle_1.webp: Eina Tulle Anime.png · https://danmachi.fandom.com/wiki/File:Eina_Tulle_Anime.png
+- eina_tulle_2.webp: Eina Pretty Outfit - DM S1Ep04.jpg · https://danmachi.fandom.com/wiki/File:Eina_Pretty_Outfit_-_DM_S1Ep04.jpg
+- eina_tulle_3.webp: Eina and Misha S1Ep03.png · https://danmachi.fandom.com/wiki/File:Eina_and_Misha_S1Ep03.png
+- eina_tulle_4.webp: DanMachi Volume 6 57.jpg · https://danmachi.fandom.com/wiki/File:DanMachi_Volume_6_57.jpg
+- eina_tulle_5.webp: DanMachi Short Stories Compilation 1 05.jpg · https://danmachi.fandom.com/wiki/File:DanMachi_Short_Stories_Compilation_1_05.jpg
+- finn_deimne_1.webp: Finn Deimne Character Art.png · https://danmachi.fandom.com/wiki/File:Finn_Deimne_Character_Art.png
+- finn_deimne_2.webp: Sword Oratoria Volume 4 4.jpg · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_4_4.jpg
+- finn_deimne_3.webp: Sword Oratoria Volume 5 Cover.png · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_5_Cover.png
+- finn_deimne_4.webp: Sword Oratoria Volume 7 4.png · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_7_4.png
+- finn_deimne_5.webp: Finn Deimne SO Anime.png · https://danmachi.fandom.com/wiki/File:Finn_Deimne_SO_Anime.png
+- finn_deimne_6.webp: Sword Oratoria Volume 14 3.jpg · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_14_3.jpg
+- finn_deimne_7.webp: Finn Orario Rhapsodia Character Art.png · https://danmachi.fandom.com/wiki/File:Finn_Orario_Rhapsodia_Character_Art.png
+- riveria_ljos_alf_1.webp: Riveria Ljos Alf Character Art.png · https://danmachi.fandom.com/wiki/File:Riveria_Ljos_Alf_Character_Art.png
+- riveria_ljos_alf_2.webp: Riveria pfp.png · https://danmachi.fandom.com/wiki/File:Riveria_pfp.png
+- riveria_ljos_alf_3.webp: Sword Oratoria Light Novel Volume 3 Cover.png · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Light_Novel_Volume_3_Cover.png
+- riveria_ljos_alf_4.webp: Riveria Cool and Elegant Elf Tachie DanChro.jpg · https://danmachi.fandom.com/wiki/File:Riveria_Cool_and_Elegant_Elf_Tachie_DanChro.jpg
+- riveria_ljos_alf_5.webp: Sword Oratoria Volume 13 1.jpg · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_13_1.jpg
+- riveria_ljos_alf_6.webp: Sword Oratoria Volume 14 Cover.jpg · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_14_Cover.jpg
+- riveria_ljos_alf_7.webp: Sword Oratoria Volume 14 2.jpg · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_14_2.jpg
+- riveria_ljos_alf_8.webp: Riveria Fairy Commander.png · https://danmachi.fandom.com/wiki/File:Riveria_Fairy_Commander.png
+- gareth_landrock_1.webp: Gareth Landrock Art.png · https://danmachi.fandom.com/wiki/File:Gareth_Landrock_Art.png
+- gareth_landrock_2.webp: Gareth Landrock Anime.png · https://danmachi.fandom.com/wiki/File:Gareth_Landrock_Anime.png
+- gareth_landrock_3.webp: Gareth Sword Oratoria - ep07.png · https://danmachi.fandom.com/wiki/File:Gareth_Sword_Oratoria_-_ep07.png
+- gareth_landrock_4.webp: Gareth Landrock - DanMachi 2.png · https://danmachi.fandom.com/wiki/File:Gareth_Landrock_-_DanMachi_2.png
+- gareth_landrock_5.webp: Gareth Landrock 16.png · https://danmachi.fandom.com/wiki/File:Gareth_Landrock_16.png
+- loki_1.webp: Loki Anime.png · https://danmachi.fandom.com/wiki/File:Loki_Anime.png
+- loki_2.webp: Loki making fun of Royman - SO ep05.png · https://danmachi.fandom.com/wiki/File:Loki_making_fun_of_Royman_-_SO_ep05.png
+- loki_3.webp: Loki Orario Rhapsodia Character Art.png · https://danmachi.fandom.com/wiki/File:Loki_Orario_Rhapsodia_Character_Art.png
+- loki_4.webp: Loki 26.png · https://danmachi.fandom.com/wiki/File:Loki_26.png
+- bete_loga_1.webp: Bete Loga Character Art.png · https://danmachi.fandom.com/wiki/File:Bete_Loga_Character_Art.png
+- bete_loga_2.webp: Bete 3 SO Episode 01.jpg · https://danmachi.fandom.com/wiki/File:Bete_3_SO_Episode_01.jpg
+- bete_loga_3.webp: Bete 2 SO Episode 01.jpg · https://danmachi.fandom.com/wiki/File:Bete_2_SO_Episode_01.jpg
+- bete_loga_4.webp: Sword Oratoria Volume 1 6.jpg · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_1_6.jpg
+- bete_loga_5.webp: Sword Oratoria Light Novel Volume 8 Cover.png · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Light_Novel_Volume_8_Cover.png
+- bete_loga_6.webp: Sword Oratoria Volume 8 4.png · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_8_4.png
+- bete_loga_7.webp: Bete and luna child.png · https://danmachi.fandom.com/wiki/File:Bete_and_luna_child.png
+- bete_loga_8.webp: Sword Oratoria Light Novel Volume 10 LE Cover.png · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Light_Novel_Volume_10_LE_Cover.png
+- bete_loga_9.webp: Bete DanMachi XI Character Art.png · https://danmachi.fandom.com/wiki/File:Bete_DanMachi_XI_Character_Art.png
+- bete_loga_10.webp: Bete Werewolf Blanc.png · https://danmachi.fandom.com/wiki/File:Bete_Werewolf_Blanc.png
+- tiona_hiryute_1.webp: Tiona Hiryute Character Art.png · https://danmachi.fandom.com/wiki/File:Tiona_Hiryute_Character_Art.png
+- tiona_hiryute_2.webp: Sword Oratoria Volume 2 Cover.png · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_2_Cover.png
+- tiona_hiryute_3.webp: Sword Oratoria Volume 1 6.jpg · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_1_6.jpg
+- tiona_hiryute_4.webp: Tiona Hiryute Anime.png · https://danmachi.fandom.com/wiki/File:Tiona_Hiryute_Anime.png
+- tiona_hiryute_5.webp: Sword Oratoria Volume 8 3.png · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_8_3.png
+- tiona_hiryute_6.webp: Tiona Orario Rhapsodia Character Art.png · https://danmachi.fandom.com/wiki/File:Tiona_Orario_Rhapsodia_Character_Art.png
+- tione_hiryute_1.webp: Tione Hiryute Character Art.png · https://danmachi.fandom.com/wiki/File:Tione_Hiryute_Character_Art.png
+- tione_hiryute_2.webp: Tione SII.jpg · https://danmachi.fandom.com/wiki/File:Tione_SII.jpg
+- tione_hiryute_3.webp: Tione Hiryute Anime.png · https://danmachi.fandom.com/wiki/File:Tione_Hiryute_Anime.png
+- tione_hiryute_4.webp: Sword Oratoria Volume 11 5.png · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_11_5.png
+- tione_hiryute_5.webp: Tione Orario Rhapsodia Caracter Art 2.png · https://danmachi.fandom.com/wiki/File:Tione_Orario_Rhapsodia_Caracter_Art_2.png
+- lefiya_viridis_1.webp: Lefiya Viridis Character Art.png · https://danmachi.fandom.com/wiki/File:Lefiya_Viridis_Character_Art.png
+- lefiya_viridis_2.webp: Sword Oratoria Light Novel Volume 1 LE Cover.png · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Light_Novel_Volume_1_LE_Cover.png
+- lefiya_viridis_3.webp: Lefiya Viridis SO Anime.png · https://danmachi.fandom.com/wiki/File:Lefiya_Viridis_SO_Anime.png
+- lefiya_viridis_4.webp: Lefiya_Viridis_Artwork.png · https://danmachi.fandom.com/wiki/File:Lefiya_Viridis_Artwork.png
+- lefiya_viridis_5.webp: Sword Oratoria Light Novel Volume 8 LE Cover.png · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Light_Novel_Volume_8_LE_Cover.png
+- lefiya_viridis_6.webp: Sword Oratoria Volume 9 2.png · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_9_2.png
+- lefiya_viridis_7.webp: Sword Oratoria Volume 11 5.png · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_11_5.png
+- lefiya_viridis_8.webp: Sword Oratoria Volume 13 Cover.jpg · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_13_Cover.jpg
+- lefiya_viridis_9.webp: Sword Oratoria Volume 14 LE Booklet 03.jpg · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_14_LE_Booklet_03.jpg
+- lefiya_viridis_10.webp: Sword Oratoria Volume 16 Cover.jpg · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_16_Cover.jpg
+- lefiya_viridis_11.webp: Sword Oratoria Volume 13 3.jpg · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_13_3.jpg
+- hermes_1.webp: Hermes Art.png · https://danmachi.fandom.com/wiki/File:Hermes_Art.png
+- hermes_2.webp: Hermes Anime 3.png · https://danmachi.fandom.com/wiki/File:Hermes_Anime_3.png
+- hermes_3.webp: Hermes Anime 10.png · https://danmachi.fandom.com/wiki/File:Hermes_Anime_10.png
+- hermes_4.webp: Hermes Anime 8.png · https://danmachi.fandom.com/wiki/File:Hermes_Anime_8.png
+- hermes_5.webp: Hermes Anime 5.png · https://danmachi.fandom.com/wiki/File:Hermes_Anime_5.png
+- hermes_6.webp: Hermes Two-Wheel Racer.png · https://danmachi.fandom.com/wiki/File:Hermes_Two-Wheel_Racer.png
+- asfi_al_andromeda_1.webp: Asfi Al Andromeda Character Art.png · https://danmachi.fandom.com/wiki/File:Asfi_Al_Andromeda_Character_Art.png
+- asfi_al_andromeda_2.webp: Hermes and Asfi.png · https://danmachi.fandom.com/wiki/File:Hermes_and_Asfi.png
+- asfi_al_andromeda_3.webp: Hestia and Others 9.png · https://danmachi.fandom.com/wiki/File:Hestia_and_Others_9.png
+- asfi_al_andromeda_4.webp: Asfi Al Andromeda Artwork.jpg · https://danmachi.fandom.com/wiki/File:Asfi_Al_Andromeda_Artwork.jpg
+- asfi_al_andromeda_5.webp: Asfi Al Andromeda Anime 4.png · https://danmachi.fandom.com/wiki/File:Asfi_Al_Andromeda_Anime_4.png
+- asfi_al_andromeda_6.webp: Episode Asfi Cover.png · https://danmachi.fandom.com/wiki/File:Episode_Asfi_Cover.png
+- asfi_al_andromeda_7.webp: Asfi Thunderous Perseus.png · https://danmachi.fandom.com/wiki/File:Asfi_Thunderous_Perseus.png
+- aisha_belka_1.webp: Aisha Belka Anime 6.jpg · https://danmachi.fandom.com/wiki/File:Aisha_Belka_Anime_6.jpg
+- aisha_belka_2.webp: Aisha_Magnificent_Ruler.png · https://danmachi.fandom.com/wiki/File:Aisha_Magnificent_Ruler.png
+- aisha_belka_3.webp: Aisha Belka IV 1.jpg · https://danmachi.fandom.com/wiki/File:Aisha_Belka_IV_1.jpg
+- aisha_belka_4.webp: Aisha Full Body Season 4.jpg · https://danmachi.fandom.com/wiki/File:Aisha_Full_Body_Season_4.jpg
+- cassandra_ilion_1.webp: Cassandra Anime.png · https://danmachi.fandom.com/wiki/File:Cassandra_Anime.png
+- cassandra_ilion_2.webp: Cassandra Ilion Anime 1.png · https://danmachi.fandom.com/wiki/File:Cassandra_Ilion_Anime_1.png
+- cassandra_ilion_3.webp: Cassandra Full Body Season 4.jpg · https://danmachi.fandom.com/wiki/File:Cassandra_Full_Body_Season_4.jpg
+- cassandra_ilion_4.webp: Cassandra Dreamy Agent PROMO.jpg · https://danmachi.fandom.com/wiki/File:Cassandra_Dreamy_Agent_PROMO.jpg
+- filvis_challia_1.webp: Filvis Challia Character Art.png · https://danmachi.fandom.com/wiki/File:Filvis_Challia_Character_Art.png
+- filvis_challia_2.webp: Sword Oratoria Volume 3 4.jpg · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_3_4.jpg
+- filvis_challia_3.webp: Filvis Challia Anime.png · https://danmachi.fandom.com/wiki/File:Filvis_Challia_Anime.png
+- filvis_challia_4.webp: Sword Oratoria Light Novel Volume 7 LE Cover.png · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Light_Novel_Volume_7_LE_Cover.png
+- filvis_challia_5.webp: Sword Oratoria Volume 11 3.png · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_11_3.png
+- ottar_1.webp: Ottar Character Art.png · https://danmachi.fandom.com/wiki/File:Ottar_Character_Art.png
+- ottar_2.webp: Ottar Anime 2.png · https://danmachi.fandom.com/wiki/File:Ottar_Anime_2.png
+- ottar_3.webp: Ottar 3.png · https://danmachi.fandom.com/wiki/File:Ottar_3.png
+- ottar_4.webp: Ottar - DanMachi Anime 1.jpg · https://danmachi.fandom.com/wiki/File:Ottar_-_DanMachi_Anime_1.jpg
+- ottar_5.webp: Ottar S.O. 25.png · https://danmachi.fandom.com/wiki/File:Ottar_S.O._25.png
+- wiene_1.webp: Wiene with mouth slightly open.png · https://danmachi.fandom.com/wiki/File:Wiene_with_mouth_slightly_open.png
+- wiene_2.webp: Wiene didn't mean to hurt Bell.webp · https://danmachi.fandom.com/wiki/File:Wiene_didn%27t_mean_to_hurt_Bell.webp
+- wiene_3.webp: Wiene smiling.png · https://danmachi.fandom.com/wiki/File:Wiene_smiling.png
+- wiene_4.webp: Wiene Drakeguard's Will.png · https://danmachi.fandom.com/wiki/File:Wiene_Drakeguard%27s_Will.png
+- wiene_5.webp: Wiene Portrait One Wing.png · https://danmachi.fandom.com/wiki/File:Wiene_Portrait_One_Wing.png
+- amid_teasanare_1.webp: Amid Teasanare Anime.png · https://danmachi.fandom.com/wiki/File:Amid_Teasanare_Anime.png
+- amid_teasanare_2.webp: Amid Teasanare Anime 2.png · https://danmachi.fandom.com/wiki/File:Amid_Teasanare_Anime_2.png
+- amid_teasanare_3.webp: Sword Oratoria Volume 11 165.jpg · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_11_165.jpg
+- amid_teasanare_4.webp: Sword Oratoria Volume 6 33.png · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_6_33.png
+- aina_rindol_1.webp: Aina Tulle.jpg · https://danmachi.fandom.com/wiki/File:Aina_Tulle.jpg
+- alicia_forestlight_1.webp: Alicia Forestlight Artwork.png · https://danmachi.fandom.com/wiki/File:Alicia_Forestlight_Artwork.png
+- albert_waldstein_1.webp: Albert Waldstein Anime.png · https://danmachi.fandom.com/wiki/File:Albert_Waldstein_Anime.png
+- alfia_1.webp: Alfia LN Picture.png · https://danmachi.fandom.com/wiki/File:Alfia_LN_Picture.png
+- alfia_2.webp: Astraea Record Volume 2 18.jpg · https://danmachi.fandom.com/wiki/File:Astraea_Record_Volume_2_18.jpg
+- alfia_3.webp: Astraea Record Volume 3 19.jpg · https://danmachi.fandom.com/wiki/File:Astraea_Record_Volume_3_19.jpg
+- ardee_varma_1.webp: Ardee Viyasa PROMO.jpg · https://danmachi.fandom.com/wiki/File:Ardee_Viyasa_PROMO.jpg
+- ardee_varma_2.webp: Astraea Record Volume 1 17.jpg · https://danmachi.fandom.com/wiki/File:Astraea_Record_Volume_1_17.jpg
+- ardee_varma_3.webp: Astraea Record Volume 2 24.jpg · https://danmachi.fandom.com/wiki/File:Astraea_Record_Volume_2_24.jpg
+- alf_1.webp: Alf Ingame Sprite.png · https://danmachi.fandom.com/wiki/File:Alf_Ingame_Sprite.png
+- anya_fromel_1.webp: Anya Fromel Anime.png · https://danmachi.fandom.com/wiki/File:Anya_Fromel_Anime.png
+- anya_fromel_2.webp: Anya, Chloe and Lunoire Anime.jpg · https://danmachi.fandom.com/wiki/File:Anya%2C_Chloe_and_Lunoire_Anime.jpg
+- anya_fromel_3.webp: Anya Fromel Anime 3.png · https://danmachi.fandom.com/wiki/File:Anya_Fromel_Anime_3.png
+- apollo_1.webp: Apollo Anime 1.png · https://danmachi.fandom.com/wiki/File:Apollo_Anime_1.png
+- apollo_2.webp: Apollo Anime.png · https://danmachi.fandom.com/wiki/File:Apollo_Anime.png
+- allen_fromel_1.webp: Allen Anime 2.png · https://danmachi.fandom.com/wiki/File:Allen_Anime_2.png
+- allen_fromel_2.webp: Allen Fromel Anime.png · https://danmachi.fandom.com/wiki/File:Allen_Fromel_Anime.png
+- ares_1.webp: Ares Anime 3.png · https://danmachi.fandom.com/wiki/File:Ares_Anime_3.png
+- anakitty_autumn_1.webp: Anakitty Autumn Anime 2.png · https://danmachi.fandom.com/wiki/File:Anakitty_Autumn_Anime_2.png
+- anakitty_autumn_2.webp: Anakitty Autumn Anime.png · https://danmachi.fandom.com/wiki/File:Anakitty_Autumn_Anime.png
+- aria_1.webp: Aria Anime 2.png · https://danmachi.fandom.com/wiki/File:Aria_Anime_2.png
+- alize_lovell_1.webp: Astraea Record Volume 3 LE Booklet 04.jpg · https://danmachi.fandom.com/wiki/File:Astraea_Record_Volume_3_LE_Booklet_04.jpg
+- alize_lovell_2.webp: Astraea Record Volume 3 02.jpg · https://danmachi.fandom.com/wiki/File:Astraea_Record_Volume_3_02.jpg
+- anna_claes_1.webp: Anna Claes.png · https://danmachi.fandom.com/wiki/File:Anna_Claes.png
+- argana_kalif_1.webp: Sword Oratoria Volume 6 5.png · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_6_5.png
+- bache_kalif_1.webp: Argana Bache Initial Design.png · https://danmachi.fandom.com/wiki/File:Argana_Bache_Initial_Design.png
+- kali_1.webp: Kali_Portrait.png · https://danmachi.fandom.com/wiki/File:Kali_Portrait.png
+- argonaut_1.webp: Argonaut Full Equipment.jpg · https://danmachi.fandom.com/wiki/File:Argonaut_Full_Equipment.jpg
+- aphrodite_1.webp: Aphro sprite.png · https://danmachi.fandom.com/wiki/File:Aphro_sprite.png
+- alkittiene_diondra_1.webp: Alkitienne Ingame Sprite.png · https://danmachi.fandom.com/wiki/File:Alkitienne_Ingame_Sprite.png
+- alisa_larghast_1.webp: Alisa-Larghast.jpeg · https://danmachi.fandom.com/wiki/File:Alisa-Larghast.jpeg
+- astraea_1.webp: Astraea Familia Character Art Anime.png · https://danmachi.fandom.com/wiki/File:Astraea_Familia_Character_Art_Anime.png
+- asuka_kashima_1.webp: Asuka.png · https://danmachi.fandom.com/wiki/File:Asuka.png
+- aruru_1.webp: Arles Character Art.png · https://danmachi.fandom.com/wiki/File:Arles_Character_Art.png
+- asterius_1.webp: Asterius Concept Art.png · https://danmachi.fandom.com/wiki/File:Asterius_Concept_Art.png
+- asterius_2.webp: Rematch Pact Asterius.png · https://danmachi.fandom.com/wiki/File:Rematch_Pact_Asterius.png
+- artemis_1.webp: Artemis Character Art 2.jpg · https://danmachi.fandom.com/wiki/File:Artemis_Character_Art_2.jpg
+- artemis_2.webp: Artemis Art.png · https://danmachi.fandom.com/wiki/File:Artemis_Art.png
+- aura_moriel_1.webp: Aura Moriel.png · https://danmachi.fandom.com/wiki/File:Aura_Moriel.png
+- ariadne_lakrios_1.webp: Ariadne Guide.png · https://danmachi.fandom.com/wiki/File:Ariadne_Guide.png
+- balder_1.webp: Sword Oratoria Volume 13 8.jpg · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_13_8.jpg
+- bors_elder_1.webp: Bors Elder 1 - SO ep04.png · https://danmachi.fandom.com/wiki/File:Bors_Elder_1_-_SO_ep04.png
+- bom_cornwall_1.webp: Bom Cornwall Anime.png · https://danmachi.fandom.com/wiki/File:Bom_Cornwall_Anime.png
+- caam_1.webp: Caam Anime 3.png · https://danmachi.fandom.com/wiki/File:Caam_Anime_3.png
+- barca_perdix_1.webp: Barca Concept Art.png · https://danmachi.fandom.com/wiki/File:Barca_Concept_Art.png
+- belinda_altanetta_1.webp: Belinda Trailer 1.jpg · https://danmachi.fandom.com/wiki/File:Belinda_Trailer_1.jpg
+- chloe_rollo_1.webp: Ryuu and Chloe.png · https://danmachi.fandom.com/wiki/File:Ryuu_and_Chloe.png
+- chloe_rollo_2.webp: Anya, Chloe, Lunoire and Tsubaki Anime.jpg · https://danmachi.fandom.com/wiki/File:Anya%2C_Chloe%2C_Lunoire_and_Tsubaki_Anime.jpg
+- chandra_ihit_1.webp: Chandra Ihit.png · https://danmachi.fandom.com/wiki/File:Chandra_Ihit.png
+- kanu_belway_1.webp: Canoe Belway Anime.jpg · https://danmachi.fandom.com/wiki/File:Canoe_Belway_Anime.jpg
+- cruz_bussell_1.webp: Cruz Bussell Anime.png · https://danmachi.fandom.com/wiki/File:Cruz_Bussell_Anime.png
+- clarice_boyd_1.webp: Clarice Boyd.png · https://danmachi.fandom.com/wiki/File:Clarice_Boyd.png
+- daisy_kelly_1.webp: Daisy Kelly.png · https://danmachi.fandom.com/wiki/File:Daisy_Kelly.png
+- coco_collins_1.webp: Coco Collins.png · https://danmachi.fandom.com/wiki/File:Coco_Collins.png
+- the_first_crozzo_1.webp: Crozzo.jpg · https://danmachi.fandom.com/wiki/File:Crozzo.jpg
+- celty_srowa_1.webp: Celty Srowa Anime.png · https://danmachi.fandom.com/wiki/File:Celty_Srowa_Anime.png
+- cole_kuster_1.webp: Cole Kuster.png · https://danmachi.fandom.com/wiki/File:Cole_Kuster.png
+- cecil_blackliza_1.webp: Cecil Anime.jpg · https://danmachi.fandom.com/wiki/File:Cecil_Anime.jpg
+- chris_elvia_1.webp: Christia Elvia.png · https://danmachi.fandom.com/wiki/File:Christia_Elvia.png
+- corrupted_spirit_1.webp: SO15 Booklet Cover Clean.jpg · https://danmachi.fandom.com/wiki/File:SO15_Booklet_Cover_Clean.jpg
+- daphne_lauros_1.webp: Daphne Anime.png · https://danmachi.fandom.com/wiki/File:Daphne_Anime.png
+- daphne_lauros_2.webp: Daphne Full Body Season 4.jpg · https://danmachi.fandom.com/wiki/File:Daphne_Full_Body_Season_4.jpg
+- daphne_lauros_3.webp: Daphne Lauros Anime 2.png · https://danmachi.fandom.com/wiki/File:Daphne_Lauros_Anime_2.png
+- demeter_1.webp: Demeter 3.png · https://danmachi.fandom.com/wiki/File:Demeter_3.png
+- dionysus_1.webp: Dionysus Character Art.png · https://danmachi.fandom.com/wiki/File:Dionysus_Character_Art.png
+- dionysus_2.webp: Dionysus Anime.png · https://danmachi.fandom.com/wiki/File:Dionysus_Anime.png
+- dian_cecht_1.webp: Diancecht unused.png · https://danmachi.fandom.com/wiki/File:Diancecht_unused.png
+- demi_spirit_1.webp: Sword Oratoria Episode 12.png · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Episode_12.png
+- dine_1.webp: Dine Trailer 3.jpg · https://danmachi.fandom.com/wiki/File:Dine_Trailer_3.jpg
+- dormul_bolster_1.webp: Dormul Bolster.jpg · https://danmachi.fandom.com/wiki/File:Dormul_Bolster.jpg
+- dix_perdix_1.webp: Dix SO Concept Art.png · https://danmachi.fandom.com/wiki/File:Dix_SO_Concept_Art.png
+- elfie_colette_1.webp: Elfy Concept Art.png · https://danmachi.fandom.com/wiki/File:Elfy_Concept_Art.png
+- emma_flores_1.webp: Emma Flores.jpg · https://danmachi.fandom.com/wiki/File:Emma_Flores.jpg
+- enoch_1.webp: Enoch.png · https://danmachi.fandom.com/wiki/File:Enoch.png
+- elmina_1.webp: Elmina Battle Dance PROMO.jpg · https://danmachi.fandom.com/wiki/File:Elmina_Battle_Dance_PROMO.jpg
+- epimetheus_1.webp: Epimetheus_Black_Flame_Hero_PROMO.jpg · https://danmachi.fandom.com/wiki/File:Epimetheus_Black_Flame_Hero_PROMO.jpg
+- fels_1.webp: Fels Artwork.jpg · https://danmachi.fandom.com/wiki/File:Fels_Artwork.jpg
+- fels_2.webp: Fels Anime S3 (2).png · https://danmachi.fandom.com/wiki/File:Fels_Anime_S3_%282%29.png
+- falgar_batros_1.webp: Falgar Anime.png · https://danmachi.fandom.com/wiki/File:Falgar_Anime.png
+- fia_1.webp: Fear Crimson Feathers.png · https://danmachi.fandom.com/wiki/File:Fear_Crimson_Feathers.png
+- estelle_ward_1.webp: Estelle Ward.png · https://danmachi.fandom.com/wiki/File:Estelle_Ward.png
+- feena_1.webp: Feena Fairy Thunder Chant.png · https://danmachi.fandom.com/wiki/File:Feena_Fairy_Thunder_Chant.png
+- erebus_1.webp: Astraea Record Light Novel Volume 3 Limited Edition Cover.jpg · https://danmachi.fandom.com/wiki/File:Astraea_Record_Light_Novel_Volume_3_Limited_Edition_Cover.jpg
+- erebus_2.webp: Erebus as Eren.jpg · https://danmachi.fandom.com/wiki/File:Erebus_as_Eren.jpg
+- erebus_3.webp: Astraea Record Volume 1 24.jpg · https://danmachi.fandom.com/wiki/File:Astraea_Record_Volume_1_24.jpg
+- ganesha_1.webp: Ganesha.png · https://danmachi.fandom.com/wiki/File:Ganesha.png
+- ganesha_2.webp: Ganesha 1 S1Ep03.png · https://danmachi.fandom.com/wiki/File:Ganesha_1_S1Ep03.png
+- gedo_raish_1.webp: Ged Raish 2.png · https://danmachi.fandom.com/wiki/File:Ged_Raish_2.png
+- fina_1.webp: Fina.jpg · https://danmachi.fandom.com/wiki/File:Fina.jpg
+- ruu_1.webp: Roux.jpg · https://danmachi.fandom.com/wiki/File:Roux.jpg
+- lai_1.webp: Rye.jpg · https://danmachi.fandom.com/wiki/File:Rye.jpg
+- ford_1.webp: Four Character Art.png · https://danmachi.fandom.com/wiki/File:Four_Character_Art.png
+- gina_gwen_1.webp: Gina Gwen.jpg · https://danmachi.fandom.com/wiki/File:Gina_Gwen.jpg
+- garms_1.webp: Vigorous Hammerer Entrance.jpg · https://danmachi.fandom.com/wiki/File:Vigorous_Hammerer_Entrance.jpg
+- fianna_1.webp: Fianna Saint's Spear.png · https://danmachi.fandom.com/wiki/File:Fianna_Saint%27s_Spear.png
+- fulland_howls_1.webp: Fulland Trailer 3.jpg · https://danmachi.fandom.com/wiki/File:Fulland_Trailer_3.jpg
+- goibniu_1.webp: Goibniu 2 - SO ep04.png · https://danmachi.fandom.com/wiki/File:Goibniu_2_-_SO_ep04.png
+- hedin_selland_1.webp: Hedin Anime 1.png · https://danmachi.fandom.com/wiki/File:Hedin_Anime_1.png
+- hedin_selland_2.webp: Hedin Anime 2.png · https://danmachi.fandom.com/wiki/File:Hedin_Anime_2.png
+- hedin_selland_3.webp: Hedin Anime 4.png · https://danmachi.fandom.com/wiki/File:Hedin_Anime_4.png
+- hogni_ragnar_1.webp: Hogni Ragnar.jpg · https://danmachi.fandom.com/wiki/File:Hogni_Ragnar.jpg
+- hogni_ragnar_2.webp: Hogni Anime 2.png · https://danmachi.fandom.com/wiki/File:Hogni_Anime_2.png
+- alfrik_gulliver_1.webp: Gulliver Brothers Anime 1.png · https://danmachi.fandom.com/wiki/File:Gulliver_Brothers_Anime_1.png
+- alfrik_gulliver_2.webp: Alfrigg Gulliver.jpg · https://danmachi.fandom.com/wiki/File:Alfrigg_Gulliver.jpg
+- hashana_dorlia_1.webp: Hashana Anime.png · https://danmachi.fandom.com/wiki/File:Hashana_Anime.png
+- gros_1.webp: Gros Character Art.png · https://danmachi.fandom.com/wiki/File:Gros_Character_Art.png
+- gran_1.webp: Gran Character Art.png · https://danmachi.fandom.com/wiki/File:Gran_Character_Art.png
+- guile_india_1.webp: Guile India.png · https://danmachi.fandom.com/wiki/File:Guile_India.png
+- gita_meyers_1.webp: Gita Meyers.jpg · https://danmachi.fandom.com/wiki/File:Gita_Meyers.jpg
+- kaguya_gojouno_1.webp: Astrea Record Ending.webp · https://danmachi.fandom.com/wiki/File:Astrea_Record_Ending.webp
+- kaguya_gojouno_2.webp: Astraea Record Volume 3 LE Booklet 05.jpg · https://danmachi.fandom.com/wiki/File:Astraea_Record_Volume_3_LE_Booklet_05.jpg
+- kaguya_gojouno_3.webp: Kaguya CV.jpg · https://danmachi.fandom.com/wiki/File:Kaguya_CV.jpg
+- gregory_1.webp: Gregory.png · https://danmachi.fandom.com/wiki/File:Gregory.png
+- harmonia_1.webp: Harmonia PV DanChro.jpg · https://danmachi.fandom.com/wiki/File:Harmonia_PV_DanChro.jpg
+- hathor_1.webp: Hathor Anime.jpg · https://danmachi.fandom.com/wiki/File:Hathor_Anime.jpg
+- hephaistos_1.webp: Hephaestus.png · https://danmachi.fandom.com/wiki/File:Hephaestus.png
+- hephaistos_2.webp: Hephaestus S1Ep02.png · https://danmachi.fandom.com/wiki/File:Hephaestus_S1Ep02.png
+- hyacinthus_clio_1.webp: Hyakinthos Clio Anime 5.png · https://danmachi.fandom.com/wiki/File:Hyakinthos_Clio_Anime_5.png
+- hyacinthus_clio_2.webp: Hyakinthos Clio Anime 2.png · https://danmachi.fandom.com/wiki/File:Hyakinthos_Clio_Anime_2.png
+- hyacinthus_clio_3.webp: Hyakinthos Clio Anime 4.png · https://danmachi.fandom.com/wiki/File:Hyakinthos_Clio_Anime_4.png
+- chigusa_hitachi_1.webp: Takemikazuchi Familia.png · https://danmachi.fandom.com/wiki/File:Takemikazuchi_Familia.png
+- chigusa_hitachi_2.webp: Chigusa.png · https://danmachi.fandom.com/wiki/File:Chigusa.png
+- chigusa_hitachi_3.webp: Chigusa Full Body Season 4.jpg · https://danmachi.fandom.com/wiki/File:Chigusa_Full_Body_Season_4.jpg
+- horn_1.webp: Horn Anime.png · https://danmachi.fandom.com/wiki/File:Horn_Anime.png
+- horn_2.webp: Horn's Status Sheet.jpg · https://danmachi.fandom.com/wiki/File:Horn%27s_Status_Sheet.jpg
+- heith_velvet_1.webp: Heith Anime 2.png · https://danmachi.fandom.com/wiki/File:Heith_Anime_2.png
+- huey_claes_1.webp: Huey Claes.png · https://danmachi.fandom.com/wiki/File:Huey_Claes.png
+- helga_1.webp: Helga Concept Art.png · https://danmachi.fandom.com/wiki/File:Helga_Concept_Art.png
+- ishtar_1.webp: Ishtar Anime.png · https://danmachi.fandom.com/wiki/File:Ishtar_Anime.png
+- ibri_achaa_1.webp: Ibri Achaa.png · https://danmachi.fandom.com/wiki/File:Ibri_Achaa.png
+- ikelos_1.webp: Ikelos Character Art 2.png · https://danmachi.fandom.com/wiki/File:Ikelos_Character_Art_2.png
+- ilta_farna_1.webp: Ilta Farna Anime.jpg · https://danmachi.fandom.com/wiki/File:Ilta_Farna_Anime.jpg
+- iris_bennett_1.webp: Iris Bennett.jpg · https://danmachi.fandom.com/wiki/File:Iris_Bennett.jpg
+- jura_halmer_1.webp: Jura Halmer Anime.png · https://danmachi.fandom.com/wiki/File:Jura_Halmer_Anime.png
+- isabelle_brown_1.webp: Isabelle.png · https://danmachi.fandom.com/wiki/File:Isabelle.png
+- iglin_mars_1.webp: Iglin Mars.png · https://danmachi.fandom.com/wiki/File:Iglin_Mars.png
+- idun_1.webp: Idunn.jpg · https://danmachi.fandom.com/wiki/File:Idunn.jpg
+- ouka_kashima_1.webp: Ouka 2.png · https://danmachi.fandom.com/wiki/File:Ouka_2.png
+- ouka_kashima_2.webp: Ouka Full Body Season 4.jpg · https://danmachi.fandom.com/wiki/File:Ouka_Full_Body_Season_4.jpg
+- laurier_swall_1.webp: Laurier Anime.png · https://danmachi.fandom.com/wiki/File:Laurier_Anime.png
+- lett_1.webp: Let.png · https://danmachi.fandom.com/wiki/File:Let.png
+- lena_tully_1.webp: Lena Anime 3.jpg · https://danmachi.fandom.com/wiki/File:Lena_Anime_3.jpg
+- lena_tully_2.webp: Sword Oratoria Light Novel Volume 8 Cover.png · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Light_Novel_Volume_8_Cover.png
+- larfal_ljos_alf_1.webp: Larfal.jpg · https://danmachi.fandom.com/wiki/File:Larfal.jpg
+- karen_morris_1.webp: Karen Morris.jpg · https://danmachi.fandom.com/wiki/File:Karen_Morris.jpg
+- leo_diaz_1.webp: Leo Diaz.jpg · https://danmachi.fandom.com/wiki/File:Leo_Diaz.jpg
+- king_of_lakrios_1.webp: King of Lakrios.jpg · https://danmachi.fandom.com/wiki/File:King_of_Lakrios.jpg
+- laura_1.webp: Laura Character Art.jpg · https://danmachi.fandom.com/wiki/File:Laura_Character_Art.jpg
+- lazar_diarmid_1.webp: Lazarl Knight-Companion.png · https://danmachi.fandom.com/wiki/File:Lazarl_Knight-Companion.png
+- leon_vardenburg_1.webp: Leon Vardenburg.png · https://danmachi.fandom.com/wiki/File:Leon_Vardenburg.png
+- legi_gigi_1.webp: Legi Gigi.png · https://danmachi.fandom.com/wiki/File:Legi_Gigi.png
+- runoa_faust_1.webp: Lunoire Faust.png · https://danmachi.fandom.com/wiki/File:Lunoire_Faust.png
+- runoa_faust_2.webp: Anya, Chloe, Lunoire and Tsubaki Anime.jpg · https://danmachi.fandom.com/wiki/File:Anya%2C_Chloe%2C_Lunoire_and_Tsubaki_Anime.jpg
+- lulune_louie_1.webp: Lulune Louie Anime.png · https://danmachi.fandom.com/wiki/File:Lulune_Louie_Anime.png
+- lulune_louie_2.webp: Lulune Louie Artwork.jpg · https://danmachi.fandom.com/wiki/File:Lulune_Louie_Artwork.jpg
+- luan_espel_1.webp: Luan Espel Anime 4.png · https://danmachi.fandom.com/wiki/File:Luan_Espel_Anime_4.png
+- lissos_1.webp: Lissos Anime 2.png · https://danmachi.fandom.com/wiki/File:Lissos_Anime_2.png
+- luvis_lilix_1.webp: Luvis Lilix.jpg · https://danmachi.fandom.com/wiki/File:Luvis_Lilix.jpg
+- leene_arshe_1.webp: Line Arshe Anime.png · https://danmachi.fandom.com/wiki/File:Line_Arshe_Anime.png
+- lido_1.webp: Lyd Character Art.png · https://danmachi.fandom.com/wiki/File:Lyd_Character_Art.png
+- lido_2.webp: Lyd Ingame Sprite.webp · https://danmachi.fandom.com/wiki/File:Lyd_Ingame_Sprite.webp
+- love_silva_1.webp: Love Silva.jpg · https://danmachi.fandom.com/wiki/File:Love_Silva.jpg
+- lucia_ramirez_1.webp: Lucia Ramirez Character Art.png · https://danmachi.fandom.com/wiki/File:Lucia_Ramirez_Character_Art.png
+- lyra_1.webp: Lyra CV.jpg · https://danmachi.fandom.com/wiki/File:Lyra_CV.jpg
+- lyra_2.webp: Astraea Record Volume 3 LE Booklet 06.jpg · https://danmachi.fandom.com/wiki/File:Astraea_Record_Volume_3_LE_Booklet_06.jpg
+- lyra_3.webp: Lyra_Knowledge_and_Wisdom PROMO.jpg · https://danmachi.fandom.com/wiki/File:Lyra_Knowledge_and_Wisdom_PROMO.jpg
+- lidari_1.webp: Lidari.jpg · https://danmachi.fandom.com/wiki/File:Lidari.jpg
+- luke_fowl_1.webp: Luke Fowl.png · https://danmachi.fandom.com/wiki/File:Luke_Fowl.png
+- lidith_caverna_1.webp: Lidith Caverna Episode Asfi01.png · https://danmachi.fandom.com/wiki/File:Lidith_Caverna_Episode_Asfi01.png
+- miach_1.webp: Miach 3.png · https://danmachi.fandom.com/wiki/File:Miach_3.png
+- miach_2.webp: Miach 2.png · https://danmachi.fandom.com/wiki/File:Miach_2.png
+- miach_3.webp: Miach Naaza.jpg · https://danmachi.fandom.com/wiki/File:Miach_Naaza.jpg
+- mia_grand_1.webp: Mia Grand Anime.png · https://danmachi.fandom.com/wiki/File:Mia_Grand_Anime.png
+- mia_grand_2.webp: Mia Grand Orario Rhapsodia Character Art.png · https://danmachi.fandom.com/wiki/File:Mia_Grand_Orario_Rhapsodia_Character_Art.png
+- mia_grand_3.webp: Mia Grand 27.png · https://danmachi.fandom.com/wiki/File:Mia_Grand_27.png
+- merrill_tear_1.webp: Meryl Anime.png · https://danmachi.fandom.com/wiki/File:Meryl_Anime.png
+- marius_victrix_rakia_1.webp: Marius Anime 2.png · https://danmachi.fandom.com/wiki/File:Marius_Anime_2.png
+- maria_martel_1.webp: Maria Martel.jpg · https://danmachi.fandom.com/wiki/File:Maria_Martel.jpg
+- mari_1.webp: Mari_Mermaid_PROMO.jpg · https://danmachi.fandom.com/wiki/File:Mari_Mermaid_PROMO.jpg
+- marco_powell_1.webp: Marco Powell.png · https://danmachi.fandom.com/wiki/File:Marco_Powell.png
+- may_1.webp: May.png · https://danmachi.fandom.com/wiki/File:May.png
+- maylia_1.webp: Melia Knight's Bow .png · https://danmachi.fandom.com/wiki/File:Melia_Knight%27s_Bow_.png
+- mililia_soltz_1.webp: Mililia Soltz.png · https://danmachi.fandom.com/wiki/File:Mililia_Soltz.png
+- nahza_erisuis_1.webp: NaazaSII.jpg · https://danmachi.fandom.com/wiki/File:NaazaSII.jpg
+- nahza_erisuis_2.webp: Miach Naaza.jpg · https://danmachi.fandom.com/wiki/File:Miach_Naaza.jpg
+- nahza_erisuis_3.webp: Naaza Erisuis Season 2.png · https://danmachi.fandom.com/wiki/File:Naaza_Erisuis_Season_2.png
+- misha_flott_1.webp: Misha Flott.png · https://danmachi.fandom.com/wiki/File:Misha_Flott.png
+- misha_flott_2.webp: misha.png · https://danmachi.fandom.com/wiki/File:misha.png
+- olivas_act_1.webp: Olivas Act Anime.png · https://danmachi.fandom.com/wiki/File:Olivas_Act_Anime.png
+- mord_latro_1.webp: Mord Anime.png · https://danmachi.fandom.com/wiki/File:Mord_Anime.png
+- mord_latro_2.webp: Mord and Companions Art.png · https://danmachi.fandom.com/wiki/File:Mord_and_Companions_Art.png
+- narvi_roll_1.webp: Narvi Roll.png · https://danmachi.fandom.com/wiki/File:Narvi_Roll.png
+- nelly_1.webp: Nelly Concept Art.png · https://danmachi.fandom.com/wiki/File:Nelly_Concept_Art.png
+- njord_1.webp: Njord Port City Fisher.png · https://danmachi.fandom.com/wiki/File:Njord_Port_City_Fisher.png
+- orna_1.webp: Olna Speller.png · https://danmachi.fandom.com/wiki/File:Olna_Speller.png
+- natalinoe_cladfield_1.webp: Natalinoe Cladfield.png · https://danmachi.fandom.com/wiki/File:Natalinoe_Cladfield.png
+- nina_tulle_1.webp: DanMachi Volume 19 12.jpg · https://danmachi.fandom.com/wiki/File:DanMachi_Volume_19_12.jpg
+- phryne_jamil_1.webp: Phryne Anime 3.png · https://danmachi.fandom.com/wiki/File:Phryne_Anime_3.png
+- ouranos_1.webp: Ouranos Anime.png · https://danmachi.fandom.com/wiki/File:Ouranos_Anime.png
+- ouranos_2.webp: Ouranos Divine Skies.png · https://danmachi.fandom.com/wiki/File:Ouranos_Divine_Skies.png
+- penia_1.webp: Sword Oratoria Volume 10 8.jpg · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_10_8.jpg
+- oriana_drake_1.webp: Oriana Drake.jpg · https://danmachi.fandom.com/wiki/File:Oriana_Drake.jpg
+- primo_libera_1.webp: Primo Libera.jpg · https://danmachi.fandom.com/wiki/File:Primo_Libera.jpg
+- prometheus_1.webp: Ilia sprite.png · https://danmachi.fandom.com/wiki/File:Ilia_sprite.png
+- raul_nord_1.webp: Sword Oratoria Volume 6 339.jpg · https://danmachi.fandom.com/wiki/File:Sword_Oratoria_Volume_6_339.jpg
+- raul_nord_2.webp: Raul Nord Anime.png · https://danmachi.fandom.com/wiki/File:Raul_Nord_Anime.png
+- revis_1.webp: Revis Artwork.png · https://danmachi.fandom.com/wiki/File:Revis_Artwork.png
+- revis_2.webp: Revis Character Art.png · https://danmachi.fandom.com/wiki/File:Revis_Character_Art.png
+- rakta_1.webp: Rakta.png · https://danmachi.fandom.com/wiki/File:Rakta.png
+- rose_fannett_1.webp: Rose Fannett.jpg · https://danmachi.fandom.com/wiki/File:Rose_Fannett.jpg
+- rei_1.webp: Ray Character Art 2.png · https://danmachi.fandom.com/wiki/File:Ray_Character_Art_2.png
+- rehmer_1.webp: Rehmer Anime.jpg · https://danmachi.fandom.com/wiki/File:Rehmer_Anime.jpg
+- rod_1.webp: Rod.png · https://danmachi.fandom.com/wiki/File:Rod.png
+- royman_mardeel_1.webp: Royman Mardeel Anime.png · https://danmachi.fandom.com/wiki/File:Royman_Mardeel_Anime.png
+- samira_1.webp: Samira Anime.jpg · https://danmachi.fandom.com/wiki/File:Samira_Anime.jpg
+- scott_olds_1.webp: Scott Olds.png · https://danmachi.fandom.com/wiki/File:Scott_Olds.png
+- shakti_varma_1.webp: Shakti Varma.png · https://danmachi.fandom.com/wiki/File:Shakti_Varma.png
+- shakti_varma_2.webp: Shakti City Guardian PROMO.png · https://danmachi.fandom.com/wiki/File:Shakti_City_Guardian_PROMO.png
+- rubato_ryan_1.webp: Rubato Ryan.png · https://danmachi.fandom.com/wiki/File:Rubato_Ryan.png
+- momiji_shinonome_1.webp: Shinonome Momiji.png · https://danmachi.fandom.com/wiki/File:Shinonome_Momiji.png
+- ryuulu_1.webp: Ryuulu.png · https://danmachi.fandom.com/wiki/File:Ryuulu.png
+- soma_1.webp: Soma Anime 2.png · https://danmachi.fandom.com/wiki/File:Soma_Anime_2.png
+- sophie_1.webp: Sophie Anime.jpg · https://danmachi.fandom.com/wiki/File:Sophie_Anime.jpg
+- sophia_flores_1.webp: Sophia Flores.png · https://danmachi.fandom.com/wiki/File:Sophia_Flores.png
+- suu_lotti_1.webp: Suu Lotti.png · https://danmachi.fandom.com/wiki/File:Suu_Lotti.png
+- takemikazuchi_1.webp: Takemikazuchi.png · https://danmachi.fandom.com/wiki/File:Takemikazuchi.png
+- tammuz_belili_1.webp: Tammuz Belili.png · https://danmachi.fandom.com/wiki/File:Tammuz_Belili.png
+- thane_1.webp: Thane Anime.png · https://danmachi.fandom.com/wiki/File:Thane_Anime.png
+- ted_1.webp: Ted.png · https://danmachi.fandom.com/wiki/File:Ted.png
+- thanatos_1.webp: Thanatos Concept Art.png · https://danmachi.fandom.com/wiki/File:Thanatos_Concept_Art.png
+- talvi_1.webp: Talvi Beyond Winter.png · https://danmachi.fandom.com/wiki/File:Talvi_Beyond_Winter.png
+- tsubaki_collbrande_1.webp: Tsubaki - SO ep10.png · https://danmachi.fandom.com/wiki/File:Tsubaki_-_SO_ep10.png
+- tsubaki_collbrande_2.webp: Tsubaki Anime.png · https://danmachi.fandom.com/wiki/File:Tsubaki_Anime.png
+- valletta_grede_1.webp: Valletta Concept Art.png · https://danmachi.fandom.com/wiki/File:Valletta_Concept_Art.png
+- valletta_grede_2.webp: Valletta Arachnia PROMO.jpg · https://danmachi.fandom.com/wiki/File:Valletta_Arachnia_PROMO.jpg
+- kaede_tsukinokami_1.webp: Tsukinokami Kaede.png · https://danmachi.fandom.com/wiki/File:Tsukinokami_Kaede.png
+- uskari_1.webp: Uskari.jpg · https://danmachi.fandom.com/wiki/File:Uskari.jpg
+- van_1.webp: Van Anime 1.jpg · https://danmachi.fandom.com/wiki/File:Van_Anime_1.jpg
+- zanis_lustra_1.webp: Zanis Lustra.png · https://danmachi.fandom.com/wiki/File:Zanis_Lustra.png
+- zeus_1.webp: Bell's Grandfather.png · https://danmachi.fandom.com/wiki/File:Bell%27s_Grandfather.png
+- villy_1.webp: Villy Anime 3.png · https://danmachi.fandom.com/wiki/File:Villy_Anime_3.png
+- vivian_green_1.webp: Vivian Green Orario Rhapsodia Character Art.png · https://danmachi.fandom.com/wiki/File:Vivian_Green_Orario_Rhapsodia_Character_Art.png
+- vito_1.webp: Vito.jpg · https://danmachi.fandom.com/wiki/File:Vito.jpg
+- yuri_1.webp: Yuri galmus.png · https://danmachi.fandom.com/wiki/File:Yuri_galmus.png
+- zald_1.webp: Zard LN Picture.png · https://danmachi.fandom.com/wiki/File:Zard_LN_Picture.png
+- zald_2.webp: Astraea Record Volume 1 22.jpg · https://danmachi.fandom.com/wiki/File:Astraea_Record_Volume_1_22.jpg
+- zald_3.webp: Astraea Record Light Novel Volume 3 Limited Edition Cover.jpg · https://danmachi.fandom.com/wiki/File:Astraea_Record_Light_Novel_Volume_3_Limited_Edition_Cover.jpg
+
+## Places
+
+- babel.webp: Babel.png · https://danmachi.fandom.com/wiki/File:Babel.png
+- babelshop.webp: Babel Interior.png · https://danmachi.fandom.com/wiki/File:Babel_Interior.png
+- park.webp: Central Park.png · https://danmachi.fandom.com/wiki/File:Central_Park.png
+- babelhall.webp: Babel Ground Floor.png · https://danmachi.fandom.com/wiki/File:Babel_Ground_Floor.png
+- daedalus.webp: Daedaelus Street.png · https://danmachi.fandom.com/wiki/File:Daedaelus_Street.png
+- stairs.webp: Babel Spiral Staircase.png · https://danmachi.fandom.com/wiki/File:Babel_Spiral_Staircase.png
+- early.webp: Early Floors.png · https://danmachi.fandom.com/wiki/File:Early_Floors.png
+- f5.webp: 5th Floor.png · https://danmachi.fandom.com/wiki/File:5th_Floor.png
+- f10.webp: 10th Floor.png · https://danmachi.fandom.com/wiki/File:10th_Floor.png
+- f16.webp: 16th Floor.png · https://danmachi.fandom.com/wiki/File:16th_Floor.png
+- f18.webp: 18th Floor.png · https://danmachi.fandom.com/wiki/File:18th_Floor.png
+- rivira.webp: Rivira.png · https://danmachi.fandom.com/wiki/File:Rivira.png
+- f24.webp: 24th Floor.png · https://danmachi.fandom.com/wiki/File:24th_Floor.png
+- falls.webp: Great Fall.png · https://danmachi.fandom.com/wiki/File:Great_Fall.png
+- f30.webp: 30th Floor Anime.png · https://danmachi.fandom.com/wiki/File:30th_Floor_Anime.png
+- col1.webp: 37th Floor - Colosseum Anime.png · https://danmachi.fandom.com/wiki/File:37th_Floor_-_Colosseum_Anime.png
+- col2.webp: 37th Floor - Colosseum Anime 2.png · https://danmachi.fandom.com/wiki/File:37th_Floor_-_Colosseum_Anime_2.png
+- below37.webp: 37th Floor - below the Colosseum Anime.png · https://danmachi.fandom.com/wiki/File:37th_Floor_-_below_the_Colosseum_Anime.png
+- orario.webp: Orario.png · https://danmachi.fandom.com/wiki/File:Orario.png
+- shreme.webp: Shreme Old Castle Ruins.png · https://danmachi.fandom.com/wiki/File:Shreme_Old_Castle_Ruins.png
+- seoro.webp: Seolo Forest.jpg · https://danmachi.fandom.com/wiki/File:Seolo_Forest.jpg
+- melen.webp: Melen.png · https://danmachi.fandom.com/wiki/File:Melen.png
+- elsos.webp: Elsos Ruins.png · https://danmachi.fandom.com/wiki/File:Elsos_Ruins.png
+- blackdesert.webp: Black Desert.jpg · https://danmachi.fandom.com/wiki/File:Black_Desert.jpg
+- dedine.webp: Dedine.jpg · https://danmachi.fandom.com/wiki/File:Dedine.jpg
+- lakrios.webp: Lakrios.jpg · https://danmachi.fandom.com/wiki/File:Lakrios.jpg
+- guild.webp: Guild Anime.png · https://danmachi.fandom.com/wiki/File:Guild_Anime.png
+- prayer.webp: Room of Prayer.png · https://danmachi.fandom.com/wiki/File:Room_of_Prayer.png
+- hostess1.webp: Hostess of Fertility.png · https://danmachi.fandom.com/wiki/File:Hostess_of_Fertility.png
+- hostess2.webp: Daytime Hostess of Fertility.png · https://danmachi.fandom.com/wiki/File:Daytime_Hostess_of_Fertility.png
+- hostess3.webp: Hostess of Fertility 3.png · https://danmachi.fandom.com/wiki/File:Hostess_of_Fertility_3.png
+- knossos1.webp: Orichalcum Door DanMemo.jpg · https://danmachi.fandom.com/wiki/File:Orichalcum_Door_DanMemo.jpg
+- knossos2.webp: Falling Trap DanMemo.jpg · https://danmachi.fandom.com/wiki/File:Falling_Trap_DanMemo.jpg
+- knossos3.webp: Observation Pedestal Knossos DanMemo.jpg · https://danmachi.fandom.com/wiki/File:Observation_Pedestal_Knossos_DanMemo.jpg
+- knossos4.webp: Vigilance Statue DanMemo.jpg · https://danmachi.fandom.com/wiki/File:Vigilance_Statue_DanMemo.jpg
+- orphanage.webp: Maria's Orphanage.jpg · https://danmachi.fandom.com/wiki/File:Maria%27s_Orphanage.jpg
+- seal.webp: Leviathan Seal DanMemo.jpg · https://danmachi.fandom.com/wiki/File:Leviathan_Seal_DanMemo.jpg
+- aerial.webp: Aerial View of Orario.png · https://danmachi.fandom.com/wiki/File:Aerial_View_of_Orario.png
+- church.webp: DanMachi Episode 5.png · https://danmachi.fandom.com/wiki/File:DanMachi_Episode_5.png
+- hephstore.webp: Hephaestus Familia Store.png · https://danmachi.fandom.com/wiki/File:Hephaestus_Familia_Store.png
+- colosseum.webp: Colosseum.png · https://danmachi.fandom.com/wiki/File:Colosseum.png
+- amor.webp: Amor Square.png · https://danmachi.fandom.com/wiki/File:Amor_Square.png
+- bluepharm.webp: Blaue Apotheke - Sitz der Miach Familia.png · https://danmachi.fandom.com/wiki/File:Blaue_Apotheke_-_Sitz_der_Miach_Familia.png
+- wall.webp: Orario Wall.png · https://danmachi.fandom.com/wiki/File:Orario_Wall.png
+- jaga.webp: Jagamarukun Stall.png · https://danmachi.fandom.com/wiki/File:Jagamarukun_Stall.png
+- forges.webp: Hephaestus Familia Forges.png · https://danmachi.fandom.com/wiki/File:Hephaestus_Familia_Forges.png
+- twilight.webp: Twilight Manor.png · https://danmachi.fandom.com/wiki/File:Twilight_Manor.png
+- diancecht.webp: Dian Cecht Familia Pharmacy.png · https://danmachi.fandom.com/wiki/File:Dian_Cecht_Familia_Pharmacy.png
+- hammers.webp: Goibniu Familia Forge.png · https://danmachi.fandom.com/wiki/File:Goibniu_Familia_Forge.png
+- clothes.webp: Clothing Stores.png · https://danmachi.fandom.com/wiki/File:Clothing_Stores.png
+- hibachi.webp: Hibachitei.png · https://danmachi.fandom.com/wiki/File:Hibachitei.png
+- hearth.webp: Hearth Mansion Anime.png · https://danmachi.fandom.com/wiki/File:Hearth_Mansion_Anime.png
+- graveyard.webp: Adventurer Graveyard Sword Oratoria - ep07.png · https://danmachi.fandom.com/wiki/File:Adventurer_Graveyard_Sword_Oratoria_-_ep07.png
+- pleasure.webp: Entertainment District.png · https://danmachi.fandom.com/wiki/File:Entertainment_District.png
+- gnome.webp: Gnome Trader.png · https://danmachi.fandom.com/wiki/File:Gnome_Trader.png
+- ganesha.webp: I am Ganesha.png · https://danmachi.fandom.com/wiki/File:I_am_Ganesha.png
+- cormac.webp: Fianna Knights Cormac Kingdom.jpg · https://danmachi.fandom.com/wiki/File:Fianna_Knights_Cormac_Kingdom.jpg
+
+## Drawn for this extension
+
+c_belit, c_beor, c_cafe, c_casino, c_edas, c_farms, c_folkvangr, c_harbour, c_lake, c_library, c_market, c_room, c_school, c_stardust, c_street, c_tavern, c_tenement, c_trade, d_abyss, d_bridge, d_camp, d_caves, d_crimson, d_deep, d_garden, d_ice, d_moss, d_moytura, d_nest, d_pantry, d_sand, d_sorrows, d_trees, d_urn, d_village, m_d_ese, m_d_n, m_d_ne, m_d_nw, m_d_sse, m_d_ssw, m_d_w, m_east, m_ne, m_north, m_nw, m_se, m_south, m_sw, m_west
