@@ -4,6 +4,8 @@
 import { CAST, LOOKS, OUTFITS, POWERS, PLACES, MAPS, ARCS } from './data.js';
 import { byId, placeById, readChat, readMessage, readPlace, spot, lightOf, picturesFor, chooseLook, arcOfVolume, WHEN, norm } from './core.js';
 
+import { makeWindow } from './win.js';
+
 const HERE = new URL('.', import.meta.url).href;
 const PLACE_PIC = (f) => `${HERE}images/places/${f}.webp`;
 const FACE_PIC = (id, look) => `${HERE}images/portraits/${id}_${look}.webp`;
@@ -12,7 +14,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 
 // ------------------------------------------------------------------ settings
 const KEY = 'danmachi_companion';
-const DEFAULTS = { open: true, fold: false, strip: true, pages: true, tower: true, pos: null, pins: {}, places: {}, others: false, wear: false, powers: true, floor: true };
+const DEFAULTS = { open: true, fold: false, strip: true, pages: true, tower: true, pos: null, map: null, pins: {}, places: {}, others: false, wear: false, powers: true, floor: true };
 let S = { ...DEFAULTS };
 try { S = { ...DEFAULTS, ...JSON.parse(localStorage.getItem(KEY) || '{}') }; } catch { /* first run */ }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* storage full or blocked */ } };
@@ -29,7 +31,7 @@ let card, mapBox;
 
 const chatId = () => { const c = ctx(); return String(c?.getCurrentChatId?.() ?? c?.chatId ?? ''); };
 /** Only speak up in chats of this world; other cards stay untouched. */
-const ours = () => { const c = ctx(); return /danmachi|orario|familia/i.test(`${c?.name2 || ''} ${c?.characters?.[c?.characterId]?.name || ''}`) || (view && view.headAt >= 0); };
+const ours = () => { const c = ctx(); return /danmachi|orario|familia/i.test(`${c?.name2 || ''} ${c?.characters?.[c?.characterId]?.name || ''}`) || (view?.headAt >= 0 && /orario|familia|falna/i.test(String(c?.chat?.[view.headAt]?.mes || '').slice(0, 3000))); };
 
 function compute(upto) {
   const chat = ctx()?.chat || [];
@@ -61,7 +63,7 @@ function bar(kind, label, v, right, mark) {
 }
 const STATNAMES = [['str', 'Strength'], ['end', 'Endurance'], ['dex', 'Dexterity'], ['agi', 'Agility'], ['mag', 'Magic']];
 function userFace() {
-  const img = document.querySelector('#chat .mes[is_user="true"] .avatar img');
+  const img = ctx()?.lumi ? ctx().lumi.userPic() : document.querySelector('#chat .mes[is_user="true"] .avatar img');
   return img ? `<span class="dc-face big" style="--c:#f0c96a"><img src="${esc(img.src)}" alt="You" draggable="false"></span>` : '';
 }
 function excNote() {
@@ -244,14 +246,10 @@ function settings() {
 }
 
 // ------------------------------------------------------------------ drawing
-function place(el) {
-  if (!S.pos) { el.style.left = el.style.top = el.style.right = ''; return; }
-  const w = el.offsetWidth, h = el.offsetHeight;
-  el.style.right = 'auto';
-  el.style.left = `${Math.min(innerWidth - Math.min(w, 80), Math.max(80 - w, S.pos.x))}px`;
-  el.style.top = `${Math.min(innerHeight - 60, Math.max(0, S.pos.y))}px`;
-  if (h > innerHeight - 20) el.style.top = '8px';
-}
+let cardWin, mapWin;
+/** The picture grows with the panel. */
+const grow = (el, size) => { if (size?.w) el.style.setProperty('--hero', `${Math.round(Math.max(120, Math.min(Math.max(206, size.w * 0.52), (size.h || innerHeight) * 0.5)))}px`); else el.style.removeProperty('--hero'); };
+const place = () => cardWin?.place();
 function draw() {
   view = compute(viewAt ?? undefined);
   card.hidden = !S.open || !ours();
@@ -268,7 +266,7 @@ function draw() {
     if (mode === draw.mode) card.querySelector('.dc-body').scrollTop = scroll;
   }
   draw.mode = mode;
-  place(card);
+  place();
 }
 
 let queued = false;
@@ -279,14 +277,19 @@ function refresh() {           // many chat events arrive together: one redraw i
 }
 
 // ------------------------------------------------------------------ chat messages
+/** The messages on the page, each with the spot for its strip: in SillyTavern, and in Lumiverse. */
+const messagesShown = () => ctx()?.lumi?.slots() || [...document.querySelectorAll('#chat .mes')].map((el) => {
+  const box = el.querySelector('.mes_text');
+  return { i: Number(el.getAttribute('mesid')), box, get node() { return el.querySelector('.dc-strip'); }, put(n) { el.querySelector('.dc-strip')?.remove(); if (n) box.before(n); } };
+});
 function decorate() {
   const chat = ctx()?.chat || [];
-  for (const el of document.querySelectorAll('#chat .mes')) {
-    const i = Number(el.getAttribute('mesid')), m = chat[i], box = el.querySelector('.mes_text');
-    if (!m || !box) continue;
-    const old = el.querySelector('.dc-strip');
-    const info = S.strip && !m.is_user ? readMessage(m.mes) : null;
-    if (!info?.hasHeader || !info.place) { old?.remove(); continue; }
+  for (const at of messagesShown()) {
+    const { i, box } = at, m = chat[i];
+    if (!m || box === null) continue;
+    const old = at.node;
+    const info = S.strip && !m.is_user && ours() ? readMessage(m.mes) : null;
+    if (!info?.hasHeader || !info.place) { if (old) at.put(null); continue; }
     const key = JSON.stringify([info.place, info.period, info.arc, info.hp, info.lv, info.cast.map((c) => c.id), S.pins[chatId()], S.places[info.place], S.pages]);
     if (old?.dataset.key === key) continue;
     const spotAt = S.places[info.place] ? { loc: { place: placeById.get(S.places[info.place]) } } : readPlace(info.place);
@@ -295,8 +298,7 @@ function decorate() {
     strip.className = 'dc-strip'; strip.dataset.key = key; strip.dataset.at = i; strip.title = 'Look at this scene in the companion';
     const f = spotAt.loc.floor, name = f != null ? `Floor ${f}` : spotAt.loc.place?.n || info.place.split(/→|->/).pop().trim();
     strip.innerHTML = `<img src="${PLACE_PIC(pic?.f || 'orario')}" alt="" loading="lazy"><span class="dc-striptext"><b>${esc(name)}</b>${info.hp != null ? `<span class="dc-mini-bar hp" title="HP ${info.hp}%"><i style="width:${info.hp}%"></i></span>` : ''}</span><span class="dc-faces">${info.cast.map((c) => c.id).filter(Boolean).slice(0, 6).map((id) => face(id, '', '', lookOf(id, { head: info }))).join('')}</span>`;
-    old?.remove();
-    box.before(strip);
+    at.put(strip);
   }
 }
 
@@ -312,10 +314,11 @@ function openMap() {
   mapBox.addEventListener('click', onMapClick);
   mapBox.addEventListener('wheel', onWheel, { passive: false });
   mapBox.addEventListener('pointerdown', onPan);
+  mapWin = makeWindow({ host: mapBox, el: () => mapBox?.querySelector('.dc-mapcard'), drag: '.dc-maphead', min: [320, 300], get: () => S.map, set: (g, done) => { S.map = g; if (done) save(); }, off: () => innerWidth <= 700, changed: () => { if (zoom) applyZoom(); } });
   document.addEventListener('keydown', onKey, true);
   drawMap();
 }
-function closeMap() { mapBox?.remove(); mapBox = null; document.removeEventListener('keydown', onKey, true); }
+function closeMap() { mapBox?.remove(); mapBox = mapWin = null; document.removeEventListener('keydown', onKey, true); }
 const onKey = (e) => { if (e.key === 'Escape') { e.stopPropagation(); closeMap(); } };
 const KEY_PINS = new Set(['babel', 'guild', 'hostess', 'hearth', 'twilight', 'folkvangr', 'daedalus', 'colosseum', 'pleasure', 'market', 'workshops', 'graveyard', 'ganesha', 'church', 'meren', 'school', 'edas', 'seoro', 'shreme', 'stardust', 'library', 'wall']);
 
@@ -342,6 +345,7 @@ function drawMap() {
     <div class="dc-stagebox"><div class="dc-stagein" style="aspect-ratio:${M.w}/${M.h}"><img class="${mapAt === 'dungeon' ? '' : view.light}" src="${MAP_PIC(mapAt)}" alt="${esc(M.n)} map" draggable="false">${r ? routeSvg(r, mapAt) : ''}${[...spots.values()].map(pin).join('')}${here ? `<i class="dc-dot big" style="${pinCss(here, mapAt)}"><b>${esc(floorText() || 'You')}</b></i>` : ''}</div>
       <div class="dc-zoom"><button data-z="in" aria-label="Zoom in">+</button><button data-z="out" aria-label="Zoom out">−</button><button data-z="all" aria-label="Whole map" title="Whole map">▣</button><button data-z="me" aria-label="Zoom to me" title="Zoom to me">◎</button></div></div>
     <div class="dc-mapfoot">${sel ? `<div class="dc-gal">${pics.map((p) => `<img src="${PLACE_PIC(p.f)}" alt="${esc(sel.n)}" loading="lazy">`).join('')}</div><div class="dc-seltext"><b>${esc(sel.n)}</b>${same.length > 1 ? `<div class="dc-same">${same.map((p) => `<button data-pin="${p.id}" class="${p === sel ? 'on' : ''}">${esc(p.n)}</button>`).join('')}</div>` : ''}<p>${esc(sel.d || (sel.i ? [sel.i[0], sel.i[1]].filter(Boolean).join('. ') + '.' : ''))}</p></div>` : ''}<p class="dc-here">${esc(where)}</p></div></div>`;
+  mapWin?.place();
   if (!zoom) {
     zoom = { k: 1, x: 0, y: 0 };
     if (mapAt === 'dungeon' && here) centre(here, 1); else zoom.k = least();
@@ -430,16 +434,15 @@ const actions = {
   map() { openMap(); },
   'look-prev'() { stepLook(-1); }, 'look-next'() { stepLook(1); },
   unpin() { const p = S.pins[chatId()]; delete p[person]; if (!Object.keys(p).length) delete S.pins[chatId()]; save(); refresh(); },
-  resetpos() { S.pos = null; save(); },
+  resetpos() { S.pos = S.map = null; save(); },
 };
-let dragged = false;
 function onCardClick(e) {
-  if (dragged) { dragged = false; return; }
   const act = e.target.closest('[data-act]'), who = e.target.closest('[data-person]'), go = e.target.closest('[data-goto]');
   if (act) actions[act.dataset.act]?.();
   else if (go) {
     const mes = document.querySelector(`#chat .mes[mesid="${go.dataset.goto}"]`);
-    if (mes) mes.scrollIntoView({ block: 'center' });
+    if (ctx()?.lumi?.scrollTo(Number(go.dataset.goto))) { /* Lumiverse went there */ }
+    else if (mes) mes.scrollIntoView({ block: 'center' });
     else { viewAt = Number(go.dataset.goto); person = null; }                       // SillyTavern has not loaded that far back
   }
   else if (who) { person = who.dataset.person; panel = 'scene'; }
@@ -458,19 +461,9 @@ function onCardInput(e) {
   find = e.target.value;
   card.querySelector('[data-list]').innerHTML = listOthers();
 }
-function onDrag(e) {
-  if (!e.target.closest('[data-drag]') || e.target.closest('button')) return;
-  const b = card.getBoundingClientRect(), sx = e.clientX, sy = e.clientY;
-  dragged = false;
-  const move = (ev) => {
-    if (!dragged && Math.hypot(ev.clientX - sx, ev.clientY - sy) < 5) return;
-    dragged = true; S.pos = { x: b.left + ev.clientX - sx, y: b.top + ev.clientY - sy }; place(card);
-  };
-  const up = () => { removeEventListener('pointermove', move); removeEventListener('pointerup', up); removeEventListener('pointercancel', up); if (dragged) { save(); setTimeout(() => { dragged = false; }, 0); } };
-  addEventListener('pointermove', move); addEventListener('pointerup', up); addEventListener('pointercancel', up);
-}
 function toggle() { S.open = !S.open; if (S.open) S.fold = false; save(); draw(); }
 function menuItem(icon, label, fn) {
+  if (ctx()?.lumi) { ctx().lumi.menu(label, fn); return; }
   const menu = document.getElementById('extensionsMenu');
   if (!menu) return;
   const el = document.createElement('div');
@@ -487,7 +480,7 @@ function start(c) {
   card.addEventListener('click', onCardClick);
   card.addEventListener('change', onCardChange);
   card.addEventListener('input', onCardInput);
-  card.addEventListener('pointerdown', onDrag);
+  cardWin = makeWindow({ host: card, el: () => card, drag: '.dc-hero, [data-drag]', get: () => S.pos, set: (g, done) => { S.pos = g; if (done) save(); }, small: () => S.fold, changed: grow });
   card.addEventListener('toggle', (e) => {
     const k = e.target.dataset?.keep;
     if (!k || S[k] === e.target.open) return;
@@ -501,7 +494,7 @@ function start(c) {
     viewAt = readChat(ctx()?.chat || []).headAt === at ? null : at;
     person = null; panel = 'scene'; S.open = true; S.fold = false; save(); draw();
   });
-  addEventListener('resize', () => { place(card); applyZoom(); });
+  addEventListener('resize', () => { place(); mapWin?.place(); applyZoom(); });
   menuItem('fa-dungeon', 'DanMachi Companion', toggle);
   menuItem('fa-map-location-dot', 'DanMachi map', () => { view = compute(); if (!mapBox) openMap(); });
   const E = c.eventTypes || c.event_types || {};

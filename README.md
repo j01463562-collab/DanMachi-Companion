@@ -2,6 +2,16 @@
 
 A panel for SillyTavern that follows the DanMachi Living World card. It reads the WORLD STATE header that the card already writes. It never calls a model, adds nothing to the prompt, costs no tokens and works offline.
 
+## New in 1.1.0: SillyTavern and Lumiverse, and a real window
+
+- **One folder for both apps.** The same GitHub repository installs in SillyTavern and in Lumiverse.
+- **It behaves like a window.** Drag it by its top, pull any edge or corner to resize it. Double-click the top to put it back. It remembers its place and size. Maps and picture windows do the same on a wide screen.
+
+**Lumiverse:** Extensions → Install from Source → paste the link of your repository. It needs no permissions.
+**SillyTavern:** Extensions → Install extension → paste the same link.
+
+The files must lie at the top of the repository: `spindle.json` and `manifest.json` have to be visible on its first page, not inside a folder. If Lumiverse says "No spindle.json found", that is the reason.
+
 ## Install
 
 1. Close SillyTavern.
